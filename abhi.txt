@@ -1,0 +1,2 @@
+GitHub is a web-based platform designed for version control and collaborative software development. It utilizes Git, an open-source version control system, to enable developers and teams to manage, track, and collaborate on code and projects effectively.
+Key aspects of GitHub include:
